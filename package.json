@@ -1,0 +1,32 @@
+{
+  "name": "ai-desktop-mate",
+  "version": "1.0.0",
+  "description": "AI Desktop Companion with photo-based avatar",
+  "main": "main.js",
+  "scripts": {
+    "start": "node server.js & sleep 2 && electron .",
+    "server": "node server.js",
+    "electron": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "ai",
+    "desktop",
+    "companion"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "electron": "^28.3.3",
+    "express": "^4.21.2",
+    "openai": "^4.104.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-react": "^7.22.0"
+  }
+}
